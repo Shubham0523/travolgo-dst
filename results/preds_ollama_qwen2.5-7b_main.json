@@ -1,0 +1,2910 @@
+{
+"SNG0840.json#0": {
+"hotel-area": "south",
+"hotel-type": "hotel",
+"hotel-stars": "5",
+"hotel-internet": "yes"
+},
+"SNG0840.json#1": {
+"hotel-pricerange": "expensive",
+"hotel-stars": "4",
+"hotel-internet": "yes"
+},
+"SNG0840.json#2": {
+"hotel-pricerange": "expensive",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-bookstay": "4"
+},
+"SNG0840.json#3": {
+"hotel-pricerange": "expensive",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-bookday": "saturday",
+"hotel-bookstay": "4"
+},
+"SNG0840.json#4": {
+"hotel-pricerange": "expensive",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "4"
+},
+"SNG0840.json#5": {
+"hotel-pricerange": "expensive",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "4"
+},
+"SNG0840.json#6": {
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "3"
+},
+"SNG0840.json#7": {
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "3"
+},
+"SNG0840.json#8": {
+"hotel-area": "west",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-name": "huntingdon marriott hotel",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "3"
+},
+"SNG01290.json#0": {
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-parking": "no",
+"hotel-internet": "yes"
+},
+"SNG01290.json#1": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-parking": "no",
+"hotel-internet": "yes"
+},
+"SNG01290.json#2": {
+"hotel-area": "dontcare",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "gonville hotel",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "5",
+"hotel-bookstay": "2"
+},
+"SNG01290.json#3": {
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "gonville hotel",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "5",
+"hotel-bookstay": "2"
+},
+"SNG01290.json#4": {
+"hotel-area": "dontcare",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "gonville hotel",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "5",
+"hotel-bookstay": "2"
+},
+"SNG0888.json#0": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse"
+},
+"SNG0888.json#1": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3"
+},
+"SNG0888.json#2": {
+"hotel-area": "south",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-name": "bridge guest house",
+"hotel-bookpeople": "4"
+},
+"SNG0888.json#3": {
+"hotel-area": "south",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-name": "bridge guest house",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "4",
+"hotel-bookstay": "2"
+},
+"SNG0888.json#4": {
+"hotel-area": "south",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-name": "bridge guest house",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "4",
+"hotel-bookstay": "1"
+},
+"SNG0888.json#5": {
+"hotel-area": "south",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-name": "bridge guest house",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "4",
+"hotel-bookstay": "1"
+},
+"SNG02172.json#0": {
+"hotel-pricerange": "moderate",
+"hotel-stars": "2"
+},
+"SNG02172.json#1": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-stars": "2"
+},
+"SNG02172.json#2": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-stars": "2",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "ashley hotel"
+},
+"SNG02172.json#3": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-stars": "2",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "ashley hotel"
+},
+"SNG02172.json#4": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-stars": "2",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "ashley hotel"
+},
+"SNG1004.json#0": {
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-stars": "4"
+},
+"SNG1004.json#1": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG1004.json#2": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-name": "acorn guest house",
+"hotel-bookpeople": "3"
+},
+"SNG1004.json#3": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-name": "acorn guest house",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "4"
+},
+"SNG1004.json#4": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-name": "acorn guest house",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "1"
+},
+"SNG1004.json#5": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-name": "acorn guest house",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "1"
+},
+"SNG0832.json#0": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "hotel"
+},
+"SNG0832.json#1": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "hotel",
+"hotel-stars": "0",
+"hotel-parking": "yes"
+},
+"SNG0832.json#2": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "hotel",
+"hotel-stars": "0",
+"hotel-parking": "yes",
+"hotel-name": "el shaddai"
+},
+"SNG0832.json#3": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "hotel",
+"hotel-stars": "0",
+"hotel-parking": "yes",
+"hotel-name": "el shaddai"
+},
+"SNG0832.json#4": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "hotel",
+"hotel-stars": "0",
+"hotel-parking": "yes"
+},
+"SNG0832.json#5": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "0",
+"hotel-parking": "yes",
+"hotel-name": "el shaddai"
+},
+"SNG0832.json#6": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "0",
+"hotel-parking": "yes",
+"hotel-name": "el shaddai"
+},
+"SNG01884.json#0": {
+"hotel-area": "east",
+"hotel-internet": "yes"
+},
+"SNG01884.json#1": {
+"hotel-area": "east",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG01884.json#2": {
+"hotel-area": "east",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "5"
+},
+"SNG01884.json#3": {
+"hotel-area": "east",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "allenbell",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "5"
+},
+"SNG01353.json#0": {
+"hotel-internet": "yes"
+},
+"SNG01353.json#1": {
+"hotel-pricerange": "moderate",
+"hotel-stars": "4",
+"hotel-parking": "no",
+"hotel-internet": "yes"
+},
+"SNG01353.json#2": {
+"hotel-pricerange": "moderate",
+"hotel-stars": "4",
+"hotel-internet": "yes"
+},
+"SNG01353.json#3": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-name": "a and b guest house"
+},
+"SNG01353.json#4": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-name": "a and b guest house",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "3"
+},
+"SNG01353.json#5": {
+"hotel-pricerange": "moderate",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-name": "and b guest house",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "3"
+},
+"SNG01353.json#6": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-name": "acorn guest house",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "3"
+},
+"SNG01353.json#7": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-name": "acorn guest house",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "2"
+},
+"SNG01353.json#8": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-name": "acorn guest house",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "2"
+},
+"SNG0927.json#0": {
+"hotel-name": "lensfield hotel"
+},
+"SNG0927.json#1": {
+"hotel-area": "south",
+"hotel-type": "hotel",
+"hotel-name": "lensfield hotel",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "7",
+"hotel-bookstay": "3"
+},
+"SNG0927.json#2": {
+"hotel-area": "south",
+"hotel-type": "hotel",
+"hotel-name": "lensfield hotel",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "7",
+"hotel-bookstay": "3"
+},
+"SNG0940.json#0": {
+"hotel-area": "south",
+"hotel-parking": "yes"
+},
+"SNG0940.json#1": {
+"hotel-area": "south",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0940.json#2": {
+"hotel-area": "south",
+"hotel-type": "hotel",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "5"
+},
+"SNG0940.json#3": {
+"hotel-area": "south",
+"hotel-type": "hotel",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "the lensfield hotel",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "5"
+},
+"SNG01692.json#0": {
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG01692.json#1": {
+"hotel-area": "south",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-parking": "yes"
+},
+"SNG01692.json#2": {
+"hotel-area": "south",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-parking": "yes",
+"hotel-name": "bridge guest house",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "3"
+},
+"SNG01692.json#3": {
+"hotel-area": "south",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-parking": "yes",
+"hotel-name": "bridge guest house",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "8"
+},
+"SNG01692.json#4": {
+"hotel-area": "south",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-parking": "yes",
+"hotel-name": "bridge guest house",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "3"
+},
+"SNG01692.json#5": {
+"hotel-area": "south",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-parking": "yes",
+"hotel-name": "bridge guest house",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "3"
+},
+"SNG1042.json#0": {
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG1042.json#1": {
+"hotel-pricerange": "cheap",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG1042.json#2": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-bookday": "monday"
+},
+"SNG1042.json#3": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-bookday": "monday",
+"hotel-bookstay": "5"
+},
+"SNG1042.json#4": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "5"
+},
+"SNG1042.json#5": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "3"
+},
+"SNG1042.json#6": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "alexander bed and breakfast",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "3"
+},
+"SNG0792.json#0": {
+"hotel-pricerange": "cheap",
+"hotel-stars": "4"
+},
+"SNG0792.json#1": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4"
+},
+"SNG0792.json#2": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "3"
+},
+"SNG0792.json#3": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-name": "autumn house",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "3"
+},
+"SNG0792.json#4": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-name": "autumn house",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "3"
+},
+"SNG0792.json#5": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-name": "autumn house",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "3"
+},
+"SNG01936.json#0": {
+"hotel-area": "north",
+"hotel-type": "guesthouse"
+},
+"SNG01936.json#1": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-name": "b and b",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "5"
+},
+"SNG01936.json#2": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-name": "city centre b and b",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "5"
+},
+"SNG01262.json#0": {
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG01262.json#1": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG01262.json#2": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "2"
+},
+"SNG01262.json#3": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "2"
+},
+"SNG01262.json#4": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-stars": "dontcare",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "2"
+},
+"SNG01262.json#5": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "2"
+},
+"SNG01262.json#6": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "arbury lodge guesthouse",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "2"
+},
+"SNG01262.json#7": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-stars": "dontcare",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "arbury lodge guesthouse",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "2"
+},
+"SNG0799.json#0": {
+"hotel-pricerange": "expensive",
+"hotel-internet": "yes"
+},
+"SNG0799.json#1": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "expensive",
+"hotel-type": "guesthouse",
+"hotel-parking": "no",
+"hotel-internet": "yes"
+},
+"SNG0799.json#2": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-internet": "yes"
+},
+"SNG0799.json#3": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "no",
+"hotel-internet": "yes"
+},
+"SNG0799.json#4": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "el shaddai"
+},
+"SNG0799.json#5": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "el shaddai"
+},
+"SNG0799.json#6": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "el shaddai"
+},
+"SNG01710.json#0": {
+"hotel-name": "warkworth house"
+},
+"SNG01710.json#1": {
+"hotel-type": "hotel",
+"hotel-name": "warkworth house",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "5"
+},
+"SNG01710.json#2": {
+"hotel-type": "hotel",
+"hotel-name": "warkworth house",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "5"
+},
+"SNG01710.json#3": {
+"hotel-name": "warkworth house",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "5"
+},
+"SNG0767.json#0": {
+"hotel-area": "north",
+"hotel-type": "hotel"
+},
+"SNG0767.json#1": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-stars": "4"
+},
+"SNG0767.json#2": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "4"
+},
+"SNG0767.json#3": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-stars": "4"
+},
+"SNG0767.json#4": {
+"hotel-area": "north",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-name": "worth house",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "3"
+},
+"SNG0767.json#5": {
+"hotel-area": "north",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-name": "worth house",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "3"
+},
+"SNG0767.json#6": {
+"hotel-area": "north",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-name": "worth house",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "3"
+},
+"SNG1041.json#0": {
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG1041.json#1": {
+"hotel-area": "east",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG1041.json#2": {
+"hotel-area": "east",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG1041.json#3": {
+"hotel-area": "east",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-name": "allenbell"
+},
+"SNG1041.json#4": {
+"hotel-area": "east",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-name": "allenbell"
+},
+"SNG1041.json#5": {
+"hotel-area": "east",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-name": "allenbell"
+},
+"SNG01534.json#0": {
+"hotel-type": "hotel",
+"hotel-stars": "1",
+"hotel-parking": "yes",
+"hotel-internet": "no"
+},
+"SNG01534.json#1": {
+"hotel-type": "guesthouse",
+"hotel-stars": "1",
+"hotel-parking": "yes"
+},
+"SNG01534.json#2": {
+"hotel-type": "guesthouse",
+"hotel-stars": "1",
+"hotel-parking": "yes"
+},
+"SNG01534.json#3": {
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes"
+},
+"SNG01534.json#4": {
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "2"
+},
+"SNG01534.json#5": {
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "2"
+},
+"SNG01534.json#6": {
+"hotel-area": "dontcare",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "2"
+},
+"SNG01534.json#7": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "no",
+"hotel-name": "alexander bed and breakfast",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "2"
+},
+"SNG01534.json#8": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-name": "alexander bed and breakfast",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "2"
+},
+"SNG01534.json#9": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "no",
+"hotel-name": "alexander bed and breakfast",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "2"
+},
+"SNG0933.json#0": {
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0933.json#1": {
+"hotel-type": "hotel",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0933.json#2": {
+"hotel-type": "hotel",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "gonville hotel"
+},
+"SNG0933.json#3": {
+"hotel-type": "hotel",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "gonville hotel",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "3"
+},
+"SNG0933.json#4": {
+"hotel-type": "hotel",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "gonville hotel",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "2"
+},
+"SNG0933.json#5": {
+"hotel-type": "hotel",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "gonville hotel",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "1"
+},
+"SNG0933.json#6": {
+"hotel-type": "hotel",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "gonville hotel",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "1"
+},
+"SNG0964.json#0": {
+"hotel-area": "centre",
+"hotel-type": "hotel"
+},
+"SNG0964.json#1": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel"
+},
+"SNG0964.json#2": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-name": "gonville hotel"
+},
+"SNG0964.json#3": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-name": "gonville hotel",
+"hotel-bookpeople": "4"
+},
+"SNG0964.json#4": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-name": "gonville hotel",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "3"
+},
+"SNG0964.json#5": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-name": "gonville hotel",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "3"
+},
+"SNG01767.json#0": {
+"hotel-area": "north",
+"hotel-type": "guesthouse"
+},
+"SNG01767.json#1": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-stars": "4"
+},
+"SNG01767.json#2": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-stars": "4"
+},
+"SNG01767.json#3": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-name": "acorn guest house"
+},
+"SNG01767.json#4": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-name": "acorn guest house"
+},
+"SNG0781.json#0": {
+"hotel-name": "warkworth house"
+},
+"SNG0781.json#1": {
+"hotel-area": "east",
+"hotel-type": "guesthouse",
+"hotel-name": "warkworth house"
+},
+"SNG0781.json#2": {
+"hotel-area": "east",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-name": "warkworth house"
+},
+"SNG0781.json#3": {
+"hotel-area": "east",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-name": "warkworth house"
+},
+"SNG01538.json#0": {
+"hotel-type": "hotel",
+"hotel-stars": "0",
+"hotel-parking": "no"
+},
+"SNG01538.json#1": {
+"hotel-area": "centre",
+"hotel-type": "hotel",
+"hotel-stars": "0",
+"hotel-parking": "no",
+"hotel-name": "cityroomz"
+},
+"SNG01538.json#2": {
+"hotel-area": "centre",
+"hotel-type": "hotel",
+"hotel-stars": "0",
+"hotel-parking": "no",
+"hotel-name": "cityroomz",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "5"
+},
+"SNG01538.json#3": {
+"hotel-area": "centre",
+"hotel-type": "hotel",
+"hotel-stars": "0",
+"hotel-parking": "no",
+"hotel-name": "cityroomz",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "5"
+},
+"SNG01538.json#4": {
+"hotel-area": "centre",
+"hotel-type": "hotel",
+"hotel-stars": "0",
+"hotel-parking": "no",
+"hotel-name": "cityroomz",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "5"
+},
+"SNG01538.json#5": {
+"hotel-area": "centre",
+"hotel-type": "hotel",
+"hotel-stars": "0",
+"hotel-parking": "no",
+"hotel-name": "cityroomz",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "5"
+},
+"SNG01538.json#6": {
+"hotel-area": "centre",
+"hotel-type": "hotel",
+"hotel-stars": "0",
+"hotel-name": "cityroomz",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "5"
+},
+"SNG01538.json#7": {
+"hotel-area": "centre",
+"hotel-type": "hotel",
+"hotel-stars": "0",
+"hotel-parking": "no",
+"hotel-name": "cityroomz",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "5"
+},
+"SNG0897.json#0": {
+"hotel-pricerange": "moderate"
+},
+"SNG0897.json#1": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "moderate",
+"hotel-parking": "no",
+"hotel-internet": "yes"
+},
+"SNG0897.json#2": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "moderate",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "a and b guest house"
+},
+"SNG0897.json#3": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "archway house"
+},
+"SNG0897.json#4": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "archway house"
+},
+"SNG0830.json#0": {},
+"SNG0830.json#1": {
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0830.json#2": {
+"hotel-area": "dontcare",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0830.json#3": {
+"hotel-area": "dontcare",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "acorn guest house",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "5"
+},
+"SNG0830.json#4": {
+"hotel-area": "dontcare",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "acorn guest house",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "5"
+},
+"SNG0898.json#0": {
+"hotel-pricerange": "cheap",
+"hotel-parking": "no",
+"hotel-internet": "yes"
+},
+"SNG0898.json#1": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-stars": "3",
+"hotel-parking": "no",
+"hotel-internet": "yes"
+},
+"SNG0898.json#2": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "moderate",
+"hotel-stars": "3",
+"hotel-internet": "yes"
+},
+"SNG0898.json#3": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-internet": "yes"
+},
+"SNG0898.json#4": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-bookday": "thursday"
+},
+"SNG0898.json#5": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "bridge guest house",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "3"
+},
+"SNG0898.json#6": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "bridge guest house",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "3"
+},
+"SNG0898.json#7": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "bridge guest house",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "3"
+},
+"SNG01323.json#0": {
+"hotel-type": "hotel",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG01323.json#1": {
+"hotel-area": "centre",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG01323.json#2": {
+"hotel-area": "centre",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "alexander bed and breakfast",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "4"
+},
+"SNG01323.json#3": {
+"hotel-area": "centre",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "alexander bed and breakfast",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "4"
+},
+"SNG01323.json#4": {
+"hotel-area": "centre",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "alexander bed and breakfast",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "4"
+},
+"SNG0954.json#0": {
+"hotel-stars": "4",
+"hotel-parking": "yes"
+},
+"SNG0954.json#1": {
+"hotel-area": "centre",
+"hotel-pricerange": "moderate",
+"hotel-stars": "4",
+"hotel-parking": "yes"
+},
+"SNG0954.json#2": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-stars": "4",
+"hotel-parking": "yes"
+},
+"SNG0954.json#3": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-stars": "4",
+"hotel-parking": "yes"
+},
+"SNG0954.json#4": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-stars": "4",
+"hotel-parking": "yes"
+},
+"SNG0954.json#5": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-name": "kirkwood house"
+},
+"SNG0954.json#6": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-name": "kirkwood house"
+},
+"SNG0892.json#0": {
+"hotel-type": "hotel",
+"hotel-stars": "3"
+},
+"SNG0892.json#1": {
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-internet": "yes"
+},
+"SNG0892.json#2": {
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-internet": "yes"
+},
+"SNG0892.json#3": {
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-internet": "yes"
+},
+"SNG0892.json#4": {
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-internet": "yes"
+},
+"SNG0892.json#5": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "hamilton lodge"
+},
+"SNG0892.json#6": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "hamilton lodge"
+},
+"SNG0892.json#7": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "hamilton lodge"
+},
+"PMUL3171.json#0": {
+"hotel-area": "east",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel"
+},
+"PMUL3171.json#1": {
+"hotel-area": "east",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-internet": "yes",
+"hotel-name": "express by holiday inn cambridge"
+},
+"PMUL3171.json#2": {
+"hotel-area": "east",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-internet": "yes",
+"hotel-name": "express by holiday inn cambridge",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "2"
+},
+"PMUL3171.json#3": {
+"hotel-area": "east",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-internet": "yes",
+"hotel-name": "holiday inn cambridge",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "2"
+},
+"SNG0874.json#0": {
+"hotel-type": "guesthouse",
+"hotel-name": "arbury lodge guesthouse"
+},
+"SNG0874.json#1": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-name": "arbury lodge guesthouse",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "5",
+"hotel-bookstay": "5"
+},
+"SNG0874.json#2": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-name": "arbury lodge guesthouse",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "5",
+"hotel-bookstay": "5"
+},
+"SNG01386.json#0": {
+"hotel-type": "guesthouse",
+"hotel-name": "a and b guest house"
+},
+"SNG01386.json#1": {
+"hotel-area": "east",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-name": "a and b guest house"
+},
+"SNG01386.json#2": {
+"hotel-area": "east",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-name": "a and b guest house"
+},
+"SNG01943.json#0": {
+"hotel-pricerange": "expensive",
+"hotel-type": "guesthouse"
+},
+"SNG01943.json#1": {
+"hotel-pricerange": "expensive",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG01943.json#2": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG01943.json#3": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG01943.json#4": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-name": "allenbell"
+},
+"SNG01943.json#5": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-name": "allenbell"
+},
+"SNG0994.json#0": {
+"hotel-stars": "4",
+"hotel-internet": "yes"
+},
+"SNG0994.json#1": {
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0994.json#2": {
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0994.json#3": {
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "archway house"
+},
+"SNG0994.json#4": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "archway house"
+},
+"SNG0994.json#5": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "archway house"
+},
+"SNG0867.json#0": {
+"hotel-pricerange": "cheap"
+},
+"SNG0867.json#1": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap"
+},
+"SNG0867.json#2": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-internet": "yes"
+},
+"SNG0867.json#3": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "dontcare",
+"hotel-internet": "yes"
+},
+"SNG0867.json#4": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-internet": "yes"
+},
+"PMUL1853.json#0": {
+"hotel-type": "hotel",
+"hotel-name": "archway house"
+},
+"PMUL1853.json#1": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-name": "archway house",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "4"
+},
+"PMUL1853.json#2": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-name": "the archway house",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "4"
+},
+"SNG0991.json#0": {
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG0991.json#1": {
+"hotel-pricerange": "expensive",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG0991.json#2": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG0991.json#3": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0991.json#4": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "alexander bed and breakfast",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "4"
+},
+"SNG0991.json#5": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "alexander bed and breakfast",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "4"
+},
+"SNG0908.json#0": {
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG0908.json#1": {
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0908.json#2": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "alexander b and b",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "5"
+},
+"SNG0908.json#3": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "alexander b and b",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "2"
+},
+"SNG0908.json#4": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "alexander b and b",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "2"
+},
+"PMUL1804.json#0": {
+"hotel-type": "hotel",
+"hotel-name": "limehouse"
+},
+"PMUL1804.json#1": {
+"hotel-type": "hotel",
+"hotel-name": "limehouse",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "2"
+},
+"PMUL1804.json#2": {
+"hotel-type": "hotel",
+"hotel-name": "limehouse",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "2"
+},
+"SNG0855.json#0": {
+"hotel-type": "guesthouse",
+"hotel-internet": "yes"
+},
+"SNG0855.json#1": {
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0855.json#2": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "alexander b&b",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "4"
+},
+"SNG0855.json#3": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "alexander b&b",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "4"
+},
+"SNG0855.json#4": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "alexander b&b",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "4"
+},
+"SNG1048.json#0": {
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-parking": "yes"
+},
+"SNG1048.json#1": {
+"hotel-pricerange": "expensive",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG1048.json#2": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG1048.json#3": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-name": "allenbell",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "5",
+"hotel-bookstay": "4"
+},
+"SNG1048.json#4": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-name": "allenbell",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "5",
+"hotel-bookstay": "4"
+},
+"SNG01983.json#0": {
+"hotel-area": "east",
+"hotel-pricerange": "cheap"
+},
+"SNG01983.json#1": {
+"hotel-area": "east",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG01983.json#2": {
+"hotel-area": "east",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-name": "allenbell",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "5"
+},
+"SNG01983.json#3": {
+"hotel-area": "east",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-name": "allenbell",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "5"
+},
+"SNG01983.json#4": {
+"hotel-area": "east",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-name": "allenbell",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "5"
+},
+"PMUL4044.json#0": {
+"hotel-name": "archway house"
+},
+"PMUL4044.json#1": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "archway house",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "5",
+"hotel-bookstay": "5"
+},
+"PMUL4044.json#2": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "archway house",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "5",
+"hotel-bookstay": "5"
+},
+"PMUL2756.json#0": {},
+"PMUL2756.json#1": {
+"hotel-name": "cambridge belfry"
+},
+"PMUL2756.json#2": {
+"hotel-area": "west",
+"hotel-pricerange": "cheap",
+"hotel-type": "hotel",
+"hotel-internet": "yes",
+"hotel-name": "cambridge belfry"
+},
+"PMUL2756.json#3": {
+"hotel-area": "west",
+"hotel-pricerange": "cheap",
+"hotel-type": "hotel",
+"hotel-internet": "yes",
+"hotel-name": "cambridge belfry"
+},
+"SNG0755.json#0": {
+"hotel-internet": "yes"
+},
+"SNG0755.json#1": {
+"hotel-pricerange": "cheap",
+"hotel-internet": "yes"
+},
+"SNG0755.json#2": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-type": "hotel",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0755.json#3": {
+"hotel-area": "west",
+"hotel-pricerange": "cheap",
+"hotel-type": "hotel",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "cambridge belfry",
+"hotel-bookday": "sunday",
+"hotel-bookstay": "3"
+},
+"SNG0755.json#4": {
+"hotel-area": "west",
+"hotel-pricerange": "cheap",
+"hotel-type": "hotel",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "cambridge belfry"
+},
+"SNG0755.json#5": {
+"hotel-area": "west",
+"hotel-pricerange": "cheap",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-bookstay": "3"
+},
+"SNG0755.json#6": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0755.json#7": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-bookpeople": "4"
+},
+"SNG0755.json#8": {
+"hotel-pricerange": "cheap",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "alexander b & b",
+"hotel-bookpeople": "4"
+},
+"SNG0755.json#9": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "alexander b & b",
+"hotel-bookpeople": "4"
+},
+"SNG1026.json#0": {
+"hotel-pricerange": "moderate",
+"hotel-parking": "yes"
+},
+"SNG1026.json#1": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "2",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "acorn guest house"
+},
+"SNG1026.json#2": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "2",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG1026.json#3": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "2",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "ashley hotel"
+},
+"SNG1026.json#4": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "2",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "ashley hotel"
+},
+"SNG1026.json#5": {
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-stars": "2",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "ashley hotel"
+},
+"SNG1026.json#6": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-stars": "2",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "ashley hotel"
+},
+"SNG0772.json#0": {
+"hotel-type": "guesthouse",
+"hotel-stars": "3"
+},
+"SNG0772.json#1": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3"
+},
+"SNG0772.json#2": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0772.json#3": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"PMUL4958.json#0": {
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "3"
+},
+"PMUL4958.json#1": {
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "gonville hotel"
+},
+"PMUL4958.json#2": {
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "gonville hotel",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "2"
+},
+"PMUL4958.json#3": {
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "gonville hotel",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "2"
+},
+"SNG0805.json#0": {},
+"SNG0805.json#1": {
+"hotel-pricerange": "moderate",
+"hotel-parking": "no"
+},
+"SNG0805.json#2": {
+"hotel-pricerange": "moderate",
+"hotel-parking": "no"
+},
+"SNG0805.json#3": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-parking": "no"
+},
+"SNG0805.json#4": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-parking": "no",
+"hotel-name": "alpha-milton"
+},
+"SNG0805.json#5": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-parking": "no",
+"hotel-name": "alpha-milton",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "4"
+},
+"SNG0805.json#6": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-parking": "no",
+"hotel-name": "alpha-milton",
+"hotel-bookday": "thursday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "4"
+},
+"SNG01797.json#0": {
+"hotel-type": "hotel",
+"hotel-name": "warkworth house"
+},
+"SNG01797.json#1": {
+"hotel-type": "hotel",
+"hotel-name": "warkworth house",
+"hotel-bookday": "tuesday"
+},
+"SNG01797.json#2": {
+"hotel-type": "hotel",
+"hotel-name": "warkworth house",
+"hotel-bookday": "tuesday",
+"hotel-bookstay": "3"
+},
+"SNG01797.json#3": {
+"hotel-type": "hotel",
+"hotel-name": "warkworth house",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "3"
+},
+"SNG01797.json#4": {
+"hotel-type": "hotel",
+"hotel-name": "warkworth house",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "3"
+},
+"PMUL1982.json#0": {
+"hotel-area": "east",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel"
+},
+"PMUL1982.json#1": {
+"hotel-area": "east",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-internet": "yes",
+"hotel-name": "holiday inn cambridge"
+},
+"PMUL1982.json#2": {
+"hotel-area": "east",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-internet": "yes",
+"hotel-name": "holiday inn cambridge",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "2"
+},
+"PMUL1982.json#3": {
+"hotel-area": "east",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-internet": "yes",
+"hotel-name": "holiday inn cambridge",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "2"
+},
+"SNG1036.json#0": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap"
+},
+"SNG1036.json#1": {
+"hotel-area": "west",
+"hotel-pricerange": "cheap",
+"hotel-type": "hotel",
+"hotel-parking": "yes"
+},
+"SNG1036.json#2": {
+"hotel-area": "west",
+"hotel-pricerange": "cheap",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG1036.json#3": {
+"hotel-area": "west",
+"hotel-pricerange": "cheap",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "cambridge belfry"
+},
+"SNG1036.json#4": {
+"hotel-area": "west",
+"hotel-pricerange": "cheap",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "cambridge belfry"
+},
+"SNG1036.json#5": {
+"hotel-area": "west",
+"hotel-pricerange": "cheap",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "cambridge belfry"
+},
+"SNG0983.json#0": {
+"hotel-area": "south",
+"hotel-type": "guesthouse",
+"hotel-name": "alpha-milton guest house"
+},
+"SNG0983.json#1": {
+"hotel-type": "guesthouse",
+"hotel-name": "alpha-milton guest house",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "4",
+"hotel-bookstay": "4"
+},
+"SNG0983.json#2": {
+"hotel-type": "guesthouse",
+"hotel-name": "alpha-milton guest house",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "4",
+"hotel-bookstay": "4"
+},
+"SNG01551.json#0": {
+"hotel-stars": "3"
+},
+"SNG01551.json#1": {
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes"
+},
+"SNG01551.json#2": {
+"hotel-type": "hotel",
+"hotel-stars": "5",
+"hotel-parking": "yes"
+},
+"SNG01551.json#3": {
+"hotel-type": "hotel",
+"hotel-stars": "1",
+"hotel-parking": "yes",
+"hotel-bookstay": "1"
+},
+"SNG01551.json#4": {
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-parking": "yes",
+"hotel-bookstay": "1"
+},
+"SNG01551.json#5": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-parking": "yes",
+"hotel-bookstay": "1"
+},
+"SNG01551.json#6": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-parking": "yes",
+"hotel-name": "gonville hotel",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "2"
+},
+"SNG01551.json#7": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-parking": "yes",
+"hotel-name": "gonville hotel",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "1"
+},
+"SNG01551.json#8": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-parking": "yes",
+"hotel-name": "gonville hotel",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "1"
+},
+"SNG0941.json#0": {
+"hotel-area": "north"
+},
+"SNG0941.json#1": {
+"hotel-area": "north",
+"hotel-stars": "0"
+},
+"SNG0941.json#2": {
+"hotel-area": "north",
+"hotel-type": "guesthouse",
+"hotel-stars": "0",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "city centre north b and b"
+},
+"SNG0941.json#3": {
+"hotel-area": "north",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "0",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "city centre north b and b"
+},
+"SNG1012.json#0": {
+"hotel-type": "guesthouse",
+"hotel-stars": "3"
+},
+"SNG1012.json#1": {
+"hotel-area": "dontcare",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-internet": "yes"
+},
+"SNG1012.json#2": {
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "hamilton lodge",
+"hotel-bookpeople": "6"
+},
+"SNG1012.json#3": {
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "hamilton lodge",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "2"
+},
+"SNG1012.json#4": {
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "hamilton lodge",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "2"
+},
+"SNG1012.json#5": {
+"hotel-area": "dontcare",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "2"
+},
+"SNG1012.json#6": {
+"hotel-area": "dontcare",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "hobsons house",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "6",
+"hotel-bookstay": "2"
+},
+"SNG0779.json#0": {
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-parking": "yes"
+},
+"SNG0779.json#1": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-parking": "yes"
+},
+"SNG0779.json#2": {
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-name": "huntingdon marriott"
+},
+"SNG0779.json#3": {
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-name": "huntingdon marriott"
+},
+"SNG0797.json#0": {
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0797.json#1": {
+"hotel-pricerange": "expensive",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0797.json#2": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0797.json#3": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG0797.json#4": {
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "acorn guest house"
+},
+"SNG0962.json#0": {
+"hotel-area": "centre",
+"hotel-parking": "yes"
+},
+"SNG0962.json#1": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes"
+},
+"SNG0962.json#2": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-name": "alexander bed and breakfast",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "5"
+},
+"SNG0962.json#3": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "yes",
+"hotel-name": "alexander bed and breakfast",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "2",
+"hotel-bookstay": "5"
+},
+"SNG0979.json#0": {
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-internet": "yes"
+},
+"SNG0979.json#1": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "expensive",
+"hotel-type": "guesthouse",
+"hotel-internet": "yes"
+},
+"SNG0979.json#2": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-internet": "yes"
+},
+"SNG0979.json#3": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "no",
+"hotel-internet": "yes"
+},
+"SNG0979.json#4": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-internet": "yes",
+"hotel-name": "el shaddai"
+},
+"SNG0979.json#5": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-internet": "yes",
+"hotel-name": "el shaddai",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "4"
+},
+"SNG0979.json#6": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-internet": "yes",
+"hotel-name": "el shaddai",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "4"
+},
+"SNG0979.json#7": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-internet": "yes",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "4"
+},
+"SNG0979.json#8": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-internet": "yes",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "4"
+},
+"SNG0979.json#9": {
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-internet": "yes",
+"hotel-name": "alexander bed and breakfast",
+"hotel-bookday": "tuesday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "4"
+},
+"SNG0782.json#0": {
+"hotel-type": "guesthouse",
+"hotel-stars": "4"
+},
+"SNG0782.json#1": {
+"hotel-area": "south",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-internet": "yes"
+},
+"SNG0782.json#2": {
+"hotel-area": "south",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-name": "rosa's bed and breakfast",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "3"
+},
+"SNG0782.json#3": {
+"hotel-area": "south",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-internet": "yes",
+"hotel-name": "rosa's bed and breakfast",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "8",
+"hotel-bookstay": "3"
+},
+"SNG0822.json#0": {
+"hotel-area": "centre"
+},
+"SNG0822.json#1": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-stars": "4"
+},
+"SNG0822.json#2": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-name": "university arms hotel",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "5",
+"hotel-bookstay": "4"
+},
+"SNG0822.json#3": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-name": "university arms hotel",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "5",
+"hotel-bookstay": "4"
+},
+"SNG0822.json#4": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-name": "university arms hotel",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "5",
+"hotel-bookstay": "4"
+},
+"SNG0822.json#5": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-name": "university arms hotel",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "5",
+"hotel-bookstay": "4"
+},
+"SNG0768.json#0": {
+"hotel-stars": "4"
+},
+"SNG0768.json#1": {
+"hotel-area": "east",
+"hotel-type": "hotel",
+"hotel-stars": "4"
+},
+"SNG0768.json#2": {
+"hotel-area": "centre",
+"hotel-type": "hotel",
+"hotel-stars": "4"
+},
+"SNG0768.json#3": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "university arms hotel",
+"hotel-bookday": "saturday"
+},
+"SNG0768.json#4": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "university arms hotel",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "3"
+},
+"SNG0768.json#5": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "university arms hotel",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "2"
+},
+"SNG0768.json#6": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "university arms hotel",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "2"
+},
+"SNG0768.json#7": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "university arms hotel",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "3"
+},
+"SNG0768.json#8": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "university arms hotel",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "3"
+},
+"SNG0768.json#9": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "university arms hotel",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "5",
+"hotel-bookstay": "3"
+},
+"SNG0768.json#10": {
+"hotel-area": "centre",
+"hotel-pricerange": "expensive",
+"hotel-type": "hotel",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "university arms hotel",
+"hotel-bookday": "saturday",
+"hotel-bookpeople": "5",
+"hotel-bookstay": "3"
+},
+"SNG0775.json#0": {
+"hotel-type": "hotel",
+"hotel-stars": "3"
+},
+"SNG0775.json#1": {
+"hotel-area": "south",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-internet": "yes"
+},
+"SNG0775.json#2": {
+"hotel-area": "south",
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "3"
+},
+"SNG0775.json#3": {
+"hotel-area": "south",
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "lensfield hotel",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "3"
+},
+"SNG0775.json#4": {
+"hotel-area": "south",
+"hotel-pricerange": "moderate",
+"hotel-type": "hotel",
+"hotel-stars": "3",
+"hotel-internet": "yes",
+"hotel-name": "lensfield hotel",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "3",
+"hotel-bookstay": "3"
+},
+"SNG1016.json#0": {
+"hotel-name": "el shaddai"
+},
+"SNG1016.json#1": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "0",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "el shaddai",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "7",
+"hotel-bookstay": "3"
+},
+"SNG1016.json#2": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "0",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "el shaddai",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "7",
+"hotel-bookstay": "1"
+},
+"SNG1016.json#3": {
+"hotel-area": "centre",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "0",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "el shaddai",
+"hotel-bookday": "monday",
+"hotel-bookpeople": "7",
+"hotel-bookstay": "1"
+},
+"SNG01784.json#0": {
+"hotel-pricerange": "moderate",
+"hotel-internet": "yes"
+},
+"SNG01784.json#1": {
+"hotel-pricerange": "moderate",
+"hotel-parking": "yes",
+"hotel-internet": "yes"
+},
+"SNG01784.json#2": {
+"hotel-pricerange": "moderate",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "lovell lodge",
+"hotel-bookday": "friday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "4"
+},
+"SNG01784.json#3": {
+"hotel-area": "dontcare",
+"hotel-pricerange": "moderate",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "lovell lodge",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "4"
+},
+"SNG01784.json#4": {
+"hotel-pricerange": "moderate",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "lovell lodge",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "4"
+},
+"SNG01784.json#5": {
+"hotel-pricerange": "moderate",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "lovell lodge",
+"hotel-bookday": "wednesday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "4"
+},
+"SNG0866.json#0": {
+"hotel-parking": "yes"
+},
+"SNG0866.json#1": {
+"hotel-pricerange": "moderate",
+"hotel-parking": "yes"
+},
+"SNG0866.json#2": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "acorn guest house"
+},
+"SNG0866.json#3": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "acorn guest house"
+},
+"SNG0866.json#4": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "yes",
+"hotel-internet": "yes",
+"hotel-name": "acorn guest house"
+},
+"SNG0803.json#0": {
+"hotel-area": "south",
+"hotel-type": "guesthouse",
+"hotel-name": "alpha-milton guest house"
+},
+"SNG0803.json#1": {
+"hotel-area": "north",
+"hotel-pricerange": "moderate",
+"hotel-type": "guesthouse",
+"hotel-stars": "3",
+"hotel-name": "alpha-milton guest house"
+},
+"SNG01957.json#0": {
+"hotel-area": "north",
+"hotel-pricerange": "cheap"
+},
+"SNG01957.json#1": {
+"hotel-area": "north",
+"hotel-pricerange": "cheap"
+},
+"SNG01957.json#2": {
+"hotel-area": "north",
+"hotel-pricerange": "cheap",
+"hotel-name": "worth house"
+},
+"SNG01957.json#3": {
+"hotel-area": "north",
+"hotel-pricerange": "cheap",
+"hotel-name": "worth house",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "1"
+},
+"SNG01957.json#4": {
+"hotel-area": "north",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-parking": "no",
+"hotel-internet": "yes",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "1"
+},
+"SNG01957.json#5": {
+"hotel-area": "north",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "dontcare",
+"hotel-internet": "yes",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "1"
+},
+"SNG01957.json#6": {
+"hotel-area": "north",
+"hotel-pricerange": "cheap",
+"hotel-type": "guesthouse",
+"hotel-stars": "4",
+"hotel-parking": "no",
+"hotel-internet": "yes",
+"hotel-name": "worth house",
+"hotel-bookday": "sunday",
+"hotel-bookpeople": "1",
+"hotel-bookstay": "1"
+}
+}

@@ -32,7 +32,10 @@ CACHE = ROOT / "results" / "cache"
 
 # USD per 1M tokens (input, output incl. thinking) at PAID-tier list prices, used only to report
 # what the run would cost at scale. The free tier itself costs $0. Verify against Google's pricing page.
-PRICES = {}
+# gemini-3.5-flash-lite: paid tier Standard, $0.30 in / $2.50 out per 1M tokens. Source: third-party
+# price trackers (aitokenusagecalculator.com, aimadetools.com) that agree; Google's pricing page did
+# not list this model yet when checked (2026-12-08). Reporting only - it does not change any prediction.
+PRICES = {"gemini-3.5-flash-lite": (0.30, 2.50)}
 
 SHORT = [s.split("-", 1)[1] for s in SLOTS]
 

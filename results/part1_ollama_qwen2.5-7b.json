@@ -1,0 +1,138 @@
+[
+ {
+  "system": "rules",
+  "n": 399,
+  "jga": 0.40100250626566414,
+  "mean_slot_acc": 0.9100250626566415,
+  "per_slot": {
+   "hotel-area": {
+    "acc": 0.8596491228070176,
+    "f1": 0.8556701030927835
+   },
+   "hotel-pricerange": {
+    "acc": 0.9373433583959899,
+    "f1": 0.9452954048140044
+   },
+   "hotel-type": {
+    "acc": 0.731829573934837,
+    "f1": 0.724373576309795
+   },
+   "hotel-stars": {
+    "acc": 0.9047619047619048,
+    "f1": 0.9037037037037038
+   },
+   "hotel-parking": {
+    "acc": 0.9448621553884712,
+    "f1": 0.9005524861878453
+   },
+   "hotel-internet": {
+    "acc": 0.9674185463659147,
+    "f1": 0.9635854341736695
+   },
+   "hotel-name": {
+    "acc": 0.8345864661654135,
+    "f1": 0.8
+   },
+   "hotel-bookday": {
+    "acc": 0.9849624060150376,
+    "f1": 0.9693251533742332
+   },
+   "hotel-bookpeople": {
+    "acc": 0.9473684210526315,
+    "f1": 0.9144736842105262
+   },
+   "hotel-bookstay": {
+    "acc": 0.9874686716791979,
+    "f1": 0.9753086419753085
+   }
+  },
+  "unmentioned_fill_turn_rate": 0.23057644110275688,
+  "unmentioned_fill_slot_rate": 0.051035146846413096,
+  "unmentioned_by_slot": {
+   "hotel-type": 31,
+   "hotel-name": 26,
+   "hotel-bookpeople": 6,
+   "hotel-parking": 5,
+   "hotel-bookstay": 2,
+   "hotel-area": 20,
+   "hotel-bookday": 2,
+   "hotel-internet": 10,
+   "hotel-stars": 4
+  },
+  "latency_ms_mean": 0.02863878450755562,
+  "latency_ms_p50": 0.02863878450755562,
+  "latency_ms_p95": 0.02863878450755562,
+  "cost_usd_per_turn_paid": 0.0
+ },
+ {
+  "system": "llm:main (qwen2.5:7b)",
+  "n": 399,
+  "jga": 0.3208020050125313,
+  "mean_slot_acc": 0.8769423558897242,
+  "per_slot": {
+   "hotel-area": {
+    "acc": 0.7769423558897243,
+    "f1": 0.7798165137614679
+   },
+   "hotel-pricerange": {
+    "acc": 0.8320802005012531,
+    "f1": 0.842741935483871
+   },
+   "hotel-type": {
+    "acc": 0.6766917293233082,
+    "f1": 0.7605118829981719
+   },
+   "hotel-stars": {
+    "acc": 0.8721804511278195,
+    "f1": 0.8717948717948717
+   },
+   "hotel-parking": {
+    "acc": 0.9097744360902256,
+    "f1": 0.9081632653061226
+   },
+   "hotel-internet": {
+    "acc": 0.9298245614035088,
+    "f1": 0.9259259259259259
+   },
+   "hotel-name": {
+    "acc": 0.8521303258145363,
+    "f1": 0.81
+   },
+   "hotel-bookday": {
+    "acc": 0.9624060150375939,
+    "f1": 0.9341692789968652
+   },
+   "hotel-bookpeople": {
+    "acc": 0.9849624060150376,
+    "f1": 0.9710610932475885
+   },
+   "hotel-bookstay": {
+    "acc": 0.9724310776942355,
+    "f1": 0.9559748427672956
+   }
+  },
+  "unmentioned_fill_turn_rate": 0.49624060150375937,
+  "unmentioned_fill_slot_rate": 0.15358690418873375,
+  "unmentioned_by_slot": {
+   "hotel-area": 57,
+   "hotel-type": 102,
+   "hotel-parking": 34,
+   "hotel-pricerange": 35,
+   "hotel-internet": 28,
+   "hotel-name": 35,
+   "hotel-bookpeople": 3,
+   "hotel-bookstay": 2,
+   "hotel-bookday": 2,
+   "hotel-stars": 21
+  },
+  "latency_ms_mean": 3326.4617508161755,
+  "latency_ms_p50": 3156.5204589860514,
+  "latency_ms_p95": 5063.039958011359,
+  "input_tokens_mean": 719.2706766917294,
+  "output_tokens_mean": 56.285714285714285,
+  "thinking_tokens_mean": 0,
+  "cost_usd_per_turn_paid": 0.0,
+  "parse_errors": 0,
+  "model": "qwen2.5:7b"
+ }
+]

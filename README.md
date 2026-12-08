@@ -12,6 +12,7 @@ and reduces run-to-run variation and "unmentioned" slot fills.
 | System | JGA | Mean slot acc | Latency p50 |
 |---|---|---|---|
 | rules | 40.1% | 91.0% | 0.0 ms |
+| llm:main (qwen2.5:7b) | 32.1% | 87.7% | 3156.5 ms |
 <!--/SUMMARY-->
 
 ## Repository layout

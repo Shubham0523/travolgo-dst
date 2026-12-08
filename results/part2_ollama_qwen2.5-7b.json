@@ -1,0 +1,440 @@
+{
+ "model": "ollama_qwen2.5-7b",
+ "plain": {
+  "n_turns": 200,
+  "turns_any_change": 0.315,
+  "slot_flip_rate": 0.045,
+  "pairwise_turn_disagreement": 0.1855,
+  "jga_mean": 0.311,
+  "jga_std": 0.01067707825203132,
+  "jga_min": 0.3,
+  "jga_max": 0.33,
+  "per_slot_flip": {
+   "hotel-area": 0.13,
+   "hotel-pricerange": 0.015,
+   "hotel-type": 0.04,
+   "hotel-stars": 0.03,
+   "hotel-parking": 0.07,
+   "hotel-internet": 0.08,
+   "hotel-name": 0.035,
+   "hotel-bookday": 0.035,
+   "hotel-bookpeople": 0.0,
+   "hotel-bookstay": 0.015
+  },
+  "latency_ms_p50": 3367.9900630086195,
+  "tokens_per_turn": 779.882,
+  "cost_paid_per_turn": 0.0,
+  "parse_errors": 0,
+  "calls_per_turn": 1
+ },
+ "main": {
+  "n_turns": 200,
+  "turns_any_change": 0.305,
+  "slot_flip_rate": 0.0395,
+  "pairwise_turn_disagreement": 0.161,
+  "jga_mean": 0.317,
+  "jga_std": 0.018055470085267786,
+  "jga_min": 0.29,
+  "jga_max": 0.345,
+  "per_slot_flip": {
+   "hotel-area": 0.11,
+   "hotel-pricerange": 0.015,
+   "hotel-type": 0.1,
+   "hotel-stars": 0.05,
+   "hotel-parking": 0.045,
+   "hotel-internet": 0.025,
+   "hotel-name": 0.04,
+   "hotel-bookday": 0.005,
+   "hotel-bookpeople": 0.0,
+   "hotel-bookstay": 0.005
+  },
+  "latency_ms_p50": 3305.3801460191607,
+  "tokens_per_turn": 775.067,
+  "cost_paid_per_turn": 0.0,
+  "parse_errors": 0,
+  "calls_per_turn": 1
+ },
+ "temp0": {
+  "n_turns": 200,
+  "turns_any_change": 0.0,
+  "slot_flip_rate": 0.0,
+  "pairwise_turn_disagreement": 0.0,
+  "jga_mean": 0.33,
+  "jga_std": 0.0,
+  "jga_min": 0.33,
+  "jga_max": 0.33,
+  "per_slot_flip": {
+   "hotel-area": 0.0,
+   "hotel-pricerange": 0.0,
+   "hotel-type": 0.0,
+   "hotel-stars": 0.0,
+   "hotel-parking": 0.0,
+   "hotel-internet": 0.0,
+   "hotel-name": 0.0,
+   "hotel-bookday": 0.0,
+   "hotel-bookpeople": 0.0,
+   "hotel-bookstay": 0.0
+  },
+  "latency_ms_p50": 3388.7960624997504,
+  "tokens_per_turn": 772.96,
+  "cost_paid_per_turn": 0.0,
+  "parse_errors": 0,
+  "calls_per_turn": 1
+ },
+ "unmentioned_fills_main_full_test": {
+  "rate_per_empty_slot": 0.15358690418873375,
+  "fills": 319,
+  "turns_with_fill": 198,
+  "turn_rate": 0.49624060150375937,
+  "by_slot": {
+   "hotel-area": 57,
+   "hotel-type": 102,
+   "hotel-parking": 34,
+   "hotel-pricerange": 35,
+   "hotel-internet": 28,
+   "hotel-name": 35,
+   "hotel-bookpeople": 3,
+   "hotel-bookstay": 2,
+   "hotel-bookday": 2,
+   "hotel-stars": 21
+  }
+ },
+ "unmentioned_fill_examples": [
+  [
+   "SNG0840.json#0",
+   "hotel-area",
+   "south"
+  ],
+  [
+   "SNG0840.json#0",
+   "hotel-type",
+   "hotel"
+  ],
+  [
+   "SNG0840.json#6",
+   "hotel-type",
+   "hotel"
+  ],
+  [
+   "SNG0840.json#7",
+   "hotel-type",
+   "hotel"
+  ],
+  [
+   "SNG0840.json#8",
+   "hotel-area",
+   "west"
+  ],
+  [
+   "SNG0840.json#8",
+   "hotel-type",
+   "hotel"
+  ],
+  [
+   "SNG01290.json#0",
+   "hotel-parking",
+   "no"
+  ],
+  [
+   "SNG01290.json#1",
+   "hotel-pricerange",
+   "moderate"
+  ],
+  [
+   "SNG01290.json#1",
+   "hotel-parking",
+   "no"
+  ],
+  [
+   "SNG0888.json#2",
+   "hotel-area",
+   "south"
+  ],
+  [
+   "SNG0888.json#3",
+   "hotel-area",
+   "south"
+  ],
+  [
+   "SNG0888.json#4",
+   "hotel-area",
+   "south"
+  ],
+  [
+   "SNG0888.json#5",
+   "hotel-area",
+   "south"
+  ],
+  [
+   "SNG02172.json#1",
+   "hotel-area",
+   "north"
+  ],
+  [
+   "SNG02172.json#2",
+   "hotel-area",
+   "north"
+  ],
+  [
+   "SNG02172.json#2",
+   "hotel-parking",
+   "yes"
+  ],
+  [
+   "SNG02172.json#2",
+   "hotel-internet",
+   "yes"
+  ],
+  [
+   "SNG02172.json#3",
+   "hotel-area",
+   "north"
+  ],
+  [
+   "SNG02172.json#3",
+   "hotel-parking",
+   "yes"
+  ],
+  [
+   "SNG02172.json#3",
+   "hotel-internet",
+   "yes"
+  ],
+  [
+   "SNG02172.json#4",
+   "hotel-area",
+   "north"
+  ],
+  [
+   "SNG02172.json#4",
+   "hotel-parking",
+   "yes"
+  ],
+  [
+   "SNG02172.json#4",
+   "hotel-internet",
+   "yes"
+  ],
+  [
+   "SNG1004.json#0",
+   "hotel-type",
+   "hotel"
+  ],
+  [
+   "SNG1004.json#1",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG1004.json#2",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG1004.json#2",
+   "hotel-name",
+   "acorn guesthouse"
+  ],
+  [
+   "SNG1004.json#2",
+   "hotel-bookpeople",
+   "3"
+  ],
+  [
+   "SNG1004.json#3",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG1004.json#4",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG1004.json#5",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG0832.json#0",
+   "hotel-type",
+   "hotel"
+  ],
+  [
+   "SNG0832.json#1",
+   "hotel-type",
+   "hotel"
+  ],
+  [
+   "SNG0832.json#2",
+   "hotel-type",
+   "hotel"
+  ],
+  [
+   "SNG0832.json#2",
+   "hotel-parking",
+   "yes"
+  ],
+  [
+   "SNG0832.json#3",
+   "hotel-type",
+   "hotel"
+  ],
+  [
+   "SNG0832.json#3",
+   "hotel-parking",
+   "yes"
+  ],
+  [
+   "SNG0832.json#4",
+   "hotel-type",
+   "hotel"
+  ],
+  [
+   "SNG0832.json#5",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG0832.json#5",
+   "hotel-name",
+   "el shaddai"
+  ],
+  [
+   "SNG0832.json#6",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG0832.json#6",
+   "hotel-name",
+   "el shaddai"
+  ],
+  [
+   "SNG01884.json#2",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG01884.json#3",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG01353.json#1",
+   "hotel-parking",
+   "no"
+  ],
+  [
+   "SNG01353.json#3",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG01353.json#4",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG01353.json#6",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG01353.json#7",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG01353.json#8",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG0927.json#1",
+   "hotel-area",
+   "south"
+  ],
+  [
+   "SNG0927.json#1",
+   "hotel-type",
+   "hotel"
+  ],
+  [
+   "SNG0927.json#2",
+   "hotel-area",
+   "south"
+  ],
+  [
+   "SNG0927.json#2",
+   "hotel-type",
+   "hotel"
+  ],
+  [
+   "SNG01692.json#2",
+   "hotel-name",
+   "bridge guesthouse"
+  ],
+  [
+   "SNG01692.json#3",
+   "hotel-name",
+   "bridge guesthouse"
+  ],
+  [
+   "SNG1042.json#2",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG1042.json#3",
+   "hotel-type",
+   "guesthouse"
+  ],
+  [
+   "SNG1042.json#3",
+   "hotel-bookstay",
+   "5"
+  ],
+  [
+   "SNG1042.json#4",
+   "hotel-type",
+   "guesthouse"
+  ]
+ ],
+ "grounding_detector_main": {
+  "tp": 186,
+  "fp": 60,
+  "fn": 133,
+  "tn": 1734,
+  "precision": 0.7560975609756098,
+  "recall": 0.5830721003134797,
+  "flag_rate": 0.11642214860388074
+ },
+ "unmentioned_fills_rules": {
+  "rate_per_empty_slot": 0.051035146846413096,
+  "fills": 106,
+  "turns_with_fill": 92,
+  "turn_rate": 0.23057644110275688,
+  "by_slot": {
+   "hotel-type": 31,
+   "hotel-name": 26,
+   "hotel-bookpeople": 6,
+   "hotel-parking": 5,
+   "hotel-bookstay": 2,
+   "hotel-area": 20,
+   "hotel-bookday": 2,
+   "hotel-internet": 10,
+   "hotel-stars": 4
+  }
+ },
+ "grounding_detector_rules": {
+  "tp": 5,
+  "fp": 4,
+  "fn": 101,
+  "tn": 1704,
+  "precision": 0.5555555555555556,
+  "recall": 0.04716981132075472,
+  "flag_rate": 0.004961411245865491
+ },
+ "complete": true
+}

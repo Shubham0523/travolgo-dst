@@ -1,3 +1,56 @@
+## Error analysis: ollama_qwen2.5-7b_main
+
+Slot errors that first appear on a turn: 192; errors carried over from the previous turn: 299
+
+| Slot | missed | missed (gold not in user text) | extra | extra (ungrounded) | wrong value | total |
+|---|---|---|---|---|---|---|
+| hotel-area | 16 | 9 | 15 | 42 | 7 | 89 |
+| hotel-pricerange | 18 | 3 | 0 | 35 | 11 | 67 |
+| hotel-type | 21 | 4 | 57 | 45 | 2 | 129 |
+| hotel-stars | 20 | 6 | 5 | 16 | 4 | 51 |
+| hotel-parking | 2 | 0 | 5 | 29 | 0 | 36 |
+| hotel-internet | 0 | 0 | 9 | 19 | 0 | 28 |
+| hotel-name | 7 | 0 | 35 | 0 | 17 | 59 |
+| hotel-bookday | 7 | 0 | 2 | 0 | 6 | 15 |
+| hotel-bookpeople | 0 | 0 | 3 | 0 | 3 | 6 |
+| hotel-bookstay | 6 | 0 | 2 | 0 | 3 | 11 |
+| **all** | 97 | 22 | 133 | 186 | 53 | 491 |
+
+Sampled examples (system turn / user turn / prediction vs gold):
+
+- **hotel-type / extra** (57 errors)
+  - `SNG0775.json#1` SYS: "Yes, there are 6 I can recommend to you. Do you have other specifications, or shall I select one for you?" USER: "I would like for the hotel to be located in the south and include free wifi." → pred `hotel`, gold `∅`
+  - `SNG01538.json#3` SYS: "Booking was not successful. Perhaps another day or shorter stay?" USER: "advice me please of a better duration" → pred `hotel`, gold `∅`
+  - `SNG01797.json#3` SYS: "For how many guests please, sir?" USER: "one guest for three nights" → pred `hotel`, gold `∅`
+- **hotel-type / extra (ungrounded)** (45 errors)
+  - `SNG0867.json#4` SYS: "You are very welcome! Is there anything else I can assist you with?" USER: "That is all! Thanks!" → pred `guesthouse`, gold `∅`
+  - `SNG01353.json#3` SYS: "How about a and b guest house?" USER: "that will be nice. get me the reference numbers" → pred `guesthouse`, gold `∅`
+  - `SNG0781.json#2` SYS: "Warkworth House falls in the moderate price range. Would you like me to book a room for you?" USER: "No, that's all the information I'll need for now. Thanks so much!" → pred `guesthouse`, gold `∅`
+- **hotel-area / extra (ungrounded)** (42 errors)
+  - `SNG0979.json#1` SYS: "I have about 5 different ones all spread out over town. Do you have a certain preference on the area to stay in?" USER: "Not really on the area. But I would like an expensive guesthouse." → pred `dontcare`, gold `∅`
+  - `SNG0983.json#0` SYS: "" USER: "Can you help me find a hotel called Alpha-Milton Guest House?" → pred `south`, gold `∅`
+  - `PMUL4044.json#2` SYS: "Done. The reference number is : FFE8ZDNV" USER: "Thanks for the help." → pred `north`, gold `∅`
+- **hotel-pricerange / extra (ungrounded)** (35 errors)
+  - `SNG01551.json#5` SYS: "I'm sorry for the confusion. There are two expensive hotels with 3 stars and parking. Do you prefer the centre or the so" USER: "The centre will be fine. Thank you." → pred `expensive`, gold `∅`
+  - `SNG0768.json#7` SYS: "No, I'm sorry. I am searching for a 4 star hotel in the centre for 2 nights on Saturday. Is that correct?" USER: "I need the hotel for 3 nights starting on Saturday please." → pred `expensive`, gold `∅`
+  - `SNG01551.json#8` SYS: "Very good, sir. That worked and I have a reference number for you: PU74EXCQ ." USER: "That's all I need. Thanks ever so much!" → pred `expensive`, gold `∅`
+- **hotel-name / extra** (35 errors)
+  - `SNG0897.json#4` SYS: "The phone number is 01223575314 and it is in the north area of town." USER: "Great! Thanks for all the info. I'm all set. Bye!" → pred `archway house`, gold `∅`
+  - `SNG0768.json#7` SYS: "No, I'm sorry. I am searching for a 4 star hotel in the centre for 2 nights on Saturday. Is that correct?" USER: "I need the hotel for 3 nights starting on Saturday please." → pred `university arms hotel`, gold `∅`
+  - `SNG01767.json#3` SYS: "Okay, how about the Acorn Guest House?" USER: "Do they have internet and what's the price range?" → pred `acorn guesthouse`, gold `∅`
+- **hotel-parking / extra (ungrounded)** (29 errors)
+  - `SNG0799.json#5` SYS: "Their phone number is 01223327978, would you like help booking a room?" USER: "That's not needed. Thank you!" → pred `yes`, gold `∅`
+  - `SNG02172.json#4` SYS: "That hotel is located at 74 chesterton road." USER: "Ok thank you that is all I needed today." → pred `yes`, gold `∅`
+  - `SNG0768.json#8` SYS: "Would you like to change the number of days you are staying. I was unable to find anything." USER: "No, please continue the search." → pred `yes`, gold `∅`
+- **hotel-type / missed** (21 errors)
+  - `SNG0994.json#2` SYS: "Do you have a preference for a hotel versus a guesthouse?" USER: "No, either will work just fine." → pred `∅`, gold `['dontcare']`
+  - `SNG01784.json#4` SYS: "yes, that booking was successful for Wednesday. The reference number is J4Q4W07K . Anything else you need?" USER: "That's all, thanks." → pred `∅`, gold `['hotel']`
+  - `PMUL2756.json#0` SYS: "" USER: "Hello, can you help me with some information on a particular hotel?" → pred `∅`, gold `['hotel']`
+- **hotel-stars / missed** (20 errors)
+  - `SNG01957.json#2` SYS: "I think the Worth House is your best bet!" USER: "alright. book that one for me" → pred `∅`, gold `['dontcare']`
+  - `SNG1004.json#5` SYS: "I was able to get you 1 night at the Acorn Ref# E45FQB5O . Can I help you with anything else today?" USER: "That shall be all! Thank you!" → pred `∅`, gold `['4']`
+  - `SNG0799.json#3` SYS: "There are 9 locations that meet your requirements. Is there a particular star rating you'd prefer?" USER: "No not in particular." → pred `∅`, gold `['dontcare']`
+
 ## Error analysis: rules
 
 Slot errors that first appear on a turn: 114; errors carried over from the previous turn: 245

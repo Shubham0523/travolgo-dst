@@ -31,7 +31,10 @@ def main():
     p1 = to_md(rows) if rows else "_pending_"
     p1 += ("\n\nLatency for the LLMs is wall-clock per call (Gemini: free-tier API over the internet; Ollama: "
            "local, one request at a time). $/turn is at paid list prices where known; the free tier and the "
-           "local model cost $0.")
+           "local model cost $0. Gemini $/turn uses gemini-3.5-flash-lite paid Standard rates of $0.30 / $2.50 per "
+           "1M input / output tokens (output includes thinking), taken from third-party price trackers because "
+           "Google's pricing page did not list the model yet (checked 2026-12-08). gemini-2.5-flash, the model "
+           "first planned, is no longer served to new API keys.")
     p2 = "\n\n".join(open(f).read().strip() for f in sorted(glob.glob(str(RES / "part2_*.md")))) or "_pending_"
 
     summ = ["| System | JGA | Mean slot acc | Latency p50 |", "|---|---|---|---|"]

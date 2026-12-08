@@ -59,9 +59,9 @@
    "hotel-internet": 10,
    "hotel-stars": 4
   },
-  "latency_ms_mean": 0.03860824812019522,
-  "latency_ms_p50": 0.03860824812019522,
-  "latency_ms_p95": 0.03860824812019522,
+  "latency_ms_mean": 0.029796155439199584,
+  "latency_ms_p50": 0.029796155439199584,
+  "latency_ms_p95": 0.029796155439199584,
   "cost_usd_per_turn_paid": 0.0
  }
 ]
