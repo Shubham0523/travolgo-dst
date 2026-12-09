@@ -12,6 +12,7 @@ and reduces run-to-run variation and "unmentioned" slot fills.
 | System | JGA | Mean slot acc | Latency p50 |
 |---|---|---|---|
 | rules | 40.1% | 91.0% | 0.0 ms |
+| llm:main (gemini-3.5-flash-lite) | 48.1% | 91.8% | 3769.0 ms |
 | llm:main (qwen2.5:7b) | 32.1% | 87.7% | 3156.5 ms |
 <!--/SUMMARY-->
 
@@ -60,7 +61,7 @@ GEMINI_API_KEY=... ./scripts/run_llm_experiments.sh
 ```
 
 Model choices are environment variables: `OLLAMA_MODEL` (default `qwen2.5:7b`), `GEMINI_MODEL`
-(default `gemini-2.5-flash`), `GEMINI_RPM` (default 10). Individual steps:
+(default `gemini-3.5-flash-lite`), `GEMINI_RPM` (default 10). Individual steps:
 
 ```bash
 DST_PROVIDER=ollama DST_MODEL=qwen2.5:7b python src/run_eval.py --configs main

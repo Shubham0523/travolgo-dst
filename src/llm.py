@@ -96,7 +96,7 @@ PLAIN_SUFFIX = "\nReply with the JSON object only, no other text."
 class Config:
     name: str
     provider: str = os.environ.get("DST_PROVIDER", "gemini")   # "gemini" | "ollama"
-    model: str = os.environ.get("DST_MODEL", "gemini-2.5-flash")
+    model: str = os.environ.get("DST_MODEL", "gemini-3.5-flash-lite")
     structured: bool = True
     temperature: Optional[float] = None
     seed: Optional[int] = None

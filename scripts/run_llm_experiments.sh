@@ -11,7 +11,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 OLLAMA_MODEL=${OLLAMA_MODEL:-qwen2.5:7b}
-GEMINI_MODEL=${GEMINI_MODEL:-gemini-2.5-flash}
+GEMINI_MODEL=${GEMINI_MODEL:-gemini-3.5-flash-lite}
 GEMINI_RPM=${GEMINI_RPM:-10}
 
 if [ ! -d .venv ]; then python3 -m venv .venv; fi

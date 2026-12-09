@@ -36,6 +36,10 @@ def main():
            "Google's pricing page did not list the model yet (checked 2026-12-08). gemini-2.5-flash, the model "
            "first planned, is no longer served to new API keys.")
     p2 = "\n\n".join(open(f).read().strip() for f in sorted(glob.glob(str(RES / "part2_*.md")))) or "_pending_"
+    if not glob.glob(str(RES / "part2_gemini*.md")):
+        p2 += ("\n\nPart 2 reliability was run on the local model only. Gemini's free tier allows 500 requests "
+               "per model per day, which covers Part 1 (399 calls) but not the ~3,000 calls of the "
+               "5-run reliability study.")
 
     summ = ["| System | JGA | Mean slot acc | Latency p50 |", "|---|---|---|---|"]
     for r in rows:

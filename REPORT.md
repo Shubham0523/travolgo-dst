@@ -40,22 +40,23 @@ schema** with an enum per categorical slot, so every reply parses and uses canon
 | System | n | JGA | Mean slot acc | Latency p50 / p95 (ms) | Tokens in / out | $/turn (paid rates) | Unmentioned-fill turns |
 |---|---|---|---|---|---|---|---|
 | rules | 399 | 0.401 | 0.910 | 0.0 / 0.0 | n/a | 0.00000 | 0.231 |
+| llm:main (gemini-3.5-flash-lite) | 399 | 0.481 | 0.918 | 3769.0 / 26455.0 | 744 / 77 | 0.00042 | 0.376 |
 | llm:main (qwen2.5:7b) | 399 | 0.321 | 0.877 | 3156.5 / 5063.0 | 719 / 56 | 0.00000 | 0.496 |
 
 Per-slot accuracy (F1 in brackets):
 
-| Slot | rules | llm:main (qwen2.5:7b) |
-|---|---|---|
-| hotel-area | 0.860 (0.86) | 0.777 (0.78) |
-| hotel-pricerange | 0.937 (0.95) | 0.832 (0.84) |
-| hotel-type | 0.732 (0.72) | 0.677 (0.76) |
-| hotel-stars | 0.905 (0.90) | 0.872 (0.87) |
-| hotel-parking | 0.945 (0.90) | 0.910 (0.91) |
-| hotel-internet | 0.967 (0.96) | 0.930 (0.93) |
-| hotel-name | 0.835 (0.80) | 0.852 (0.81) |
-| hotel-bookday | 0.985 (0.97) | 0.962 (0.93) |
-| hotel-bookpeople | 0.947 (0.91) | 0.985 (0.97) |
-| hotel-bookstay | 0.987 (0.98) | 0.972 (0.96) |
+| Slot | rules | llm:main (gemini-3.5-flash-lite) | llm:main (qwen2.5:7b) |
+|---|---|---|---|
+| hotel-area | 0.860 (0.86) | 0.860 (0.87) | 0.777 (0.78) |
+| hotel-pricerange | 0.937 (0.95) | 0.945 (0.95) | 0.832 (0.84) |
+| hotel-type | 0.732 (0.72) | 0.759 (0.81) | 0.677 (0.76) |
+| hotel-stars | 0.905 (0.90) | 0.960 (0.96) | 0.872 (0.87) |
+| hotel-parking | 0.945 (0.90) | 0.960 (0.96) | 0.910 (0.91) |
+| hotel-internet | 0.967 (0.96) | 0.952 (0.95) | 0.930 (0.93) |
+| hotel-name | 0.835 (0.80) | 0.872 (0.83) | 0.852 (0.81) |
+| hotel-bookday | 0.985 (0.97) | 0.957 (0.94) | 0.962 (0.93) |
+| hotel-bookpeople | 0.947 (0.91) | 0.967 (0.95) | 0.985 (0.97) |
+| hotel-bookstay | 0.987 (0.98) | 0.947 (0.93) | 0.972 (0.96) |
 
 Latency for the LLMs is wall-clock per call (Gemini: free-tier API over the internet; Ollama: local, one request at a time). $/turn is at paid list prices where known; the free tier and the local model cost $0. Gemini $/turn uses gemini-3.5-flash-lite paid Standard rates of $0.30 / $2.50 per 1M input / output tokens (output includes thinking), taken from third-party price trackers because Google's pricing page did not list the model yet (checked 2026-12-08). gemini-2.5-flash, the model first planned, is no longer served to new API keys.
 <!--/P1-->
@@ -86,6 +87,8 @@ Model: ollama_qwen2.5-7b
 | plain | 1 | 0.315 | 0.0450 | 0.185 | 0.311 ± 0.011 | 0 | 780 | 3368 |
 | main | 1 | 0.305 | 0.0395 | 0.161 | 0.317 ± 0.018 | 0 | 775 | 3305 |
 | temp0 | 1 | 0.000 | 0.0000 | 0.000 | 0.330 ± 0.000 | 0 | 773 | 3389 |
+
+Part 2 reliability was run on the local model only. Gemini's free tier allows 500 requests per model per day, which covers Part 1 (399 calls) but not the ~3,000 calls of the 5-run reliability study.
 <!--/P2-->
 
 <!--P2_NOTES-->
