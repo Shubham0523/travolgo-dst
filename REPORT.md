@@ -31,7 +31,7 @@ propagates mistakes, and carry-over was the baseline's biggest failure mode (Sec
 short value rules (when to use "dontcare", when a proposed hotel counts as chosen, "do not copy facts the
 assistant merely mentioned") and one worked 3-turn example taken from dev. Output is **constrained by a JSON
 schema** with an enum per categorical slot, so every reply parses and uses canonical values. Two models:
-**Gemini 2.5 Flash** (hosted API, free tier) and **Qwen 2.5 7B** run locally with Ollama on an Apple M5 laptop
+**Gemini 3.5 Flash-Lite** (hosted API, free tier) and **Qwen 2.5 7B** run locally with Ollama on an Apple M5 laptop
 (24 GB). Every response is cached to disk with token counts and latency.
 
 ## 3. Results (Part 1, all 399 test turns)
@@ -75,7 +75,7 @@ The configurations add one fix at a time:
   variation ("guest house" / "guesthouse", "4" / "four"), plus parse failures.
 * **temp0 (fix 2)**: main + temperature 0 + fixed seed. Removes sampling variation.
 
-Note for the interview: the newest Claude models no longer accept a temperature setting, so "set temperature
+Side note: the newest Claude models no longer accept a temperature setting, so "set temperature
 to 0" is not a universal lever. Gemini and local models still allow it, which is one reason they were
 used here.
 
@@ -99,7 +99,18 @@ value with no evidence in the user's own words (synonyms allowed; hotel names ma
 since users accept proposals). It costs nothing and runs on every turn. A flagged slot should be confirmed
 with the user before any booking action, not silently dropped.
 
-<!--HALLU-->
+How often it happens, and how well the check catches it (all 399 test turns; a positive is a filled slot whose gold is empty):
+
+| System | Unmentioned fills | Detector precision | Detector recall | Slots flagged |
+|---|---|---|---|---|
+| rules | 106 | 0.56 | 0.05 | 0.5% |
+| Qwen 2.5 7B | 319 | 0.76 | 0.58 | 11.6% |
+| Gemini 3.5 Flash-Lite | 200 | 0.59 | 0.35 | 5.8% |
+
+The rules rarely invent values they have no text for, so their fills are mostly annotation-timing issues the
+check cannot see. For Qwen the check catches more than half of the fills, and three of every four flags are
+real. Many of the misses are values the user did say but that gold records late or not at all, so measured
+recall understates how much the check protects a booking.
 
 ## 5. Error analysis
 
@@ -195,4 +206,6 @@ charging a card. The floor matters because a bot that keeps asking for things th
 broken and drives abandonment. So I would tune per slot: high recall on booking-critical slots (day,
 people, stay, hotel name) right before a booking action, and higher precision on soft preferences
 (area, stars), where guessing wrong only changes which options are shown. Our measurements support this:
-<!--Q4_DATA-->
+the cheap grounding check flags 11.6% of Qwen's slots with 0.76 precision and 0.58 recall. That is one
+confirmation question on a minority of turns, which is a good trade before a booking. Raising its recall
+(for example a second LLM judge on booking-critical slots) is worth more than raising its precision.
